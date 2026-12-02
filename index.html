@@ -11,11 +11,12 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Comedy Kombat">
-  <link rel="stylesheet" href="style.css?v=0500905d">
+  <link rel="stylesheet" href="style.css?v=2e7cb54b">
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <script type="module" src="app.js?v=fd7eddb6"></script>
+  <script type="module" src="app.js?v=1868064f"></script>
 </head>
 <body>
+  <div id="mkBg" class="mk-bg" aria-hidden="true"></div>
   <canvas id="bgBlur" class="bgblur" width="96" height="54" aria-hidden="true"></canvas>
 <main class="app">
   <header class="topbar">
@@ -27,6 +28,7 @@
 
   <section id="screenGuest" class="screen" hidden>
     <div class="menu">
+      <div class="mk-logo"><img class="mk-emblem" src="img/ui/emblem.svg" alt=""><div class="mk-title"><span>COMEDY</span><span>KOMBAT</span></div><div class="mk-tag">ПІДПІЛЬНИЙ СТЕНДАП</div></div>
       <div class="menu-hero">🎤🥊<div class="menu-tag">ПІДПІЛЬНИЙ vs БРОДЯЧИЙ</div></div>
       <div class="menu-sub">ЯК ТЕБЕ ЗВАТИ?</div>
       <div class="code-row">
@@ -40,6 +42,7 @@
 
   <section id="screenMenu" class="screen" hidden>
     <div class="menu">
+      <div class="mk-logo"><img class="mk-emblem" src="img/ui/emblem.svg" alt=""><div class="mk-title"><span>COMEDY</span><span>KOMBAT</span></div><div class="mk-tag">ПІДПІЛЬНИЙ СТЕНДАП</div></div>
       <div class="menu-hero">🎤🥊<div class="menu-tag">ПІДПІЛЬНИЙ vs БРОДЯЧИЙ</div></div>
       <div id="menuMain">
         <button class="menu-btn primary" id="btnBot"><span>🤖 ГРАТИ З КОМПʼЮТЕРОМ</span><small>Бої наодинці та тренування</small></button>
